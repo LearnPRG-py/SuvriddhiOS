@@ -53,6 +53,8 @@ project, Linux, and/or Buildroot, read in this order:
    — tips for finding your way around a large repo, and a map of what's
    "ours" vs. upstream Buildroot.
 
+Note that this documentation is mostly AI-generated and may be slightly out of date!
+
 ## Quick facts
 
 | | |
