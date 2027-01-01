@@ -59,9 +59,9 @@ project, Linux, and/or Buildroot, read in this order:
 |---|---|
 | Base | Buildroot (aarch64 target) |
 | Target hardware | Raspberry Pi 3B+ / CM3 (bcm2710/bcm2711 device trees) |
-| Display stack | Cage (Wayland kiosk compositor) + Mesa/VC4 + Chromium (kiosk mode) |
+| Display stack | Weston (Wayland kiosk compositor) + Mesa/VC4 + Chromium (kiosk mode) |
 | Apps | `src_cs` (coding), `src_phy` (physics/chem/maths), both Preact + Vite |
 | Backend | Single C++17 binary (`civetweb`) serving a JSON API on port 8000 |
 | Static content ports | 8080 = home shell, 8081 = `src_cs` build, 8082 = `src_phy` build |
 | Update mechanism | GitHub Releases zip, staged and applied on next boot |
-| Current deployment | Pilot units in field use — see [08](./suvriddhi_docs/08-contribution-guidelines.md) |
+| Current deployment | Live units in real life — see [08](./suvriddhi_docs/08-contribution-guidelines.md) |
