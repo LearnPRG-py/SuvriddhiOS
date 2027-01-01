@@ -47,10 +47,10 @@ environment or window manager beyond Cage running one fullscreen browser.
         └────────────────────────────┴────────────────────────────┘
                          │
                          ▼
-        ┌───────────────────────────────────────────────────────┐
-        │  cage -- chromium-browser --kiosk ... http://127.0.0.1:8080 │
-        │  (Wayland compositor + browser, fullscreen, uBlock loaded)  │
-        └───────────────────────────────────────────────────────┘
+        ┌──────────────────────────────────────────────────────────────────────────┐
+        │  cage (now weston) -- chromium-browser --kiosk ... http://127.0.0.1:8080 │
+        │  (Wayland compositor + browser, fullscreen, uBlock loaded)               │
+        └──────────────────────────────────────────────────────────────────────────┘
 ```
 
 ## The pieces, in more depth
