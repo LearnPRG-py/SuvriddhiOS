@@ -153,6 +153,10 @@ screen. It:
    power/update/rollback handlers before a `reboot`/`poweroff`, so those
    processes don't hold the filesystem busy or fight the shutdown.
 
+Edit: As we use weston now while the core pattern is roughly the same, the specifics
+differ. We also have a seperate chromium launcher to consolidate it in one place and
+weston settings to relaunch chromium again if it crashes.
+
 ### `update.sh` (not `S`-prefixed — not run at boot)
 
 This one is *not* part of the boot sequence (no `S` prefix, `rcS` won't
